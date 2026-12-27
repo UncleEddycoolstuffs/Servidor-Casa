@@ -59,3 +59,10 @@ Funciona na rede da sua casa. Um hub USB com fonte, rede RJ45, carregamento e po
 ---
 
 By **Uncle Eddy Cool Stuffs (UECS)**.
+
+
+## APK de integração / Integration APK
+
+A release também traz o APK complementar `ServidorCasa-Integracao-v1.0.0.apk`. Instale-o no celular que você usa para acessar os arquivos: ele aparece no gerenciador de arquivos, para abrir o Servidor Casa direto por lá.
+
+The release also includes the complementary `ServidorCasa-Integracao-v1.0.0.apk`. Install it on the phone you use to access your files: it appears in the file manager, so you can open Servidor Casa right from there.
